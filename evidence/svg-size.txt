@@ -1,0 +1,5 @@
+-rw-r--r--  1 caterpillar  staff  616 Dec  2 18:25 miniprogram/assets/states/need-auth.svg
+-rw-r--r--  1 caterpillar  staff  540 Dec  2 18:25 miniprogram/assets/states/network-error.svg
+-rw-r--r--  1 caterpillar  staff  473 Dec  2 18:25 miniprogram/assets/states/no-data.svg
+-rw-r--r--  1 caterpillar  staff  544 Dec  2 18:25 miniprogram/assets/states/no-permission.svg
+-rw-r--r--  1 caterpillar  staff  426 Dec  2 18:25 miniprogram/assets/states/no-result.svg

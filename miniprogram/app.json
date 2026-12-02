@@ -1,0 +1,9 @@
+{
+  "pages": ["pages/home/index", "pages/dev/components"],
+  "window": {
+    "navigationBarTitleText": "组件预览",
+    "navigationBarBackgroundColor": "#f3f5f3",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f3f5f3"
+  }
+}

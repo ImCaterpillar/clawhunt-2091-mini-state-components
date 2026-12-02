@@ -1,0 +1,4 @@
+<view class="home">
+  <text class="home__title">首页</text>
+  <navigator wx:if="{{showPreview}}" class="home__link" url="/pages/dev/components">查看通用组件</navigator>
+</view>

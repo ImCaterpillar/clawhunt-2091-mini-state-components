@@ -1,0 +1,28 @@
+<view class="skeleton skeleton--{{layout}}" aria-role="status" aria-label="正在加载内容">
+  <block wx:if="{{layout === 'card-list'}}">
+    <view wx:for="{{rowIndexes}}" wx:key="*this" class="skeleton__card" aria-hidden="true">
+      <view class="bar skeleton__thumb" />
+      <view class="skeleton__card-body">
+        <view class="bar skeleton__line skeleton__line--primary" />
+        <view class="bar skeleton__line skeleton__line--short" />
+      </view>
+    </view>
+  </block>
+  <block wx:elif="{{layout === 'detail'}}">
+    <view class="bar skeleton__cover" aria-hidden="true" />
+    <view class="bar skeleton__paragraph skeleton__paragraph--wide" aria-hidden="true" />
+    <view class="bar skeleton__paragraph skeleton__paragraph--medium" aria-hidden="true" />
+    <view class="bar skeleton__paragraph skeleton__paragraph--short" aria-hidden="true" />
+  </block>
+  <block wx:else>
+    <view class="skeleton__entries" aria-hidden="true">
+      <view wx:for="{{4}}" wx:key="*this" class="bar skeleton__entry" />
+    </view>
+    <view class="skeleton__recommendations" aria-hidden="true">
+      <view wx:for="{{2}}" wx:key="*this" class="skeleton__recommendation">
+        <view class="bar skeleton__recommendation-image" />
+        <view class="bar skeleton__line skeleton__line--short" />
+      </view>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,8 @@
+<view class="loading-more" aria-role="status">
+  <t-loading wx:if="{{phase === 'loading'}}" loading theme="circular" layout="horizontal" size="36rpx" text="正在加载更多" />
+  <view wx:elif="{{phase === 'error'}}" class="loading-more__action">
+    <text>加载失败</text>
+    <t-button id="retry-button" size="small" theme="light" content="重试" bind:tap="retry" />
+  </view>
+  <view wx:else class="loading-more__end"><text>已显示全部内容</text></view>
+</view>

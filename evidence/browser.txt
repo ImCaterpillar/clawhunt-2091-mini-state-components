@@ -1,0 +1,14 @@
+$ pnpm run build && node tests/browser.cjs
+$ tsc -p tsconfig.json && node scripts/copy-native.cjs
+empty-no-data -> screenshots/empty-no-data.png | 暂无内容 | {"illustrations":1,"actions":0,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+empty-no-result -> screenshots/empty-no-result.png | 没有找到结果 | {"illustrations":1,"actions":1,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+empty-network-error -> screenshots/empty-network-error.png | 网络连接异常 | {"illustrations":1,"actions":1,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+empty-no-permission -> screenshots/empty-no-permission.png | 暂无访问权限 | {"illustrations":1,"actions":0,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+empty-need-auth -> screenshots/empty-need-auth.png | 认证后可查看 | {"illustrations":1,"actions":1,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+loading-loading -> screenshots/loading-loading.png | 正在加载更多 | {"illustrations":0,"actions":0,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+loading-no-more -> screenshots/loading-no-more.png | 已显示全部内容 | {"illustrations":0,"actions":0,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+loading-error -> screenshots/loading-error.png | 加载失败 | {"illustrations":0,"actions":1,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":null,"sweepMoves":false}
+skeleton-card-list -> screenshots/skeleton-card-list.png | card-list | {"illustrations":0,"actions":0,"cardRows":4,"detailCovers":0,"detailParagraphs":0,"homeEntries":0,"homeRecommendations":0,"animation":"state-skeleton-sweep","sweepMoves":true}
+skeleton-detail -> screenshots/skeleton-detail.png | detail | {"illustrations":0,"actions":0,"cardRows":0,"detailCovers":1,"detailParagraphs":3,"homeEntries":0,"homeRecommendations":0,"animation":"state-skeleton-sweep","sweepMoves":true}
+skeleton-home -> screenshots/skeleton-home.png | home | {"illustrations":0,"actions":0,"cardRows":0,"detailCovers":0,"detailParagraphs":0,"homeEntries":4,"homeRecommendations":2,"animation":"state-skeleton-sweep","sweepMoves":true}
+11 screenshots generated with native WXML and TDesign, Chrome 158.0.8127.89

@@ -1,0 +1,22 @@
+{
+  "name": "mini-state-components",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-native.cjs",
+    "test": "pnpm run build && node --test tests/states.test.cjs",
+    "test:browser": "pnpm run build && node tests/browser.cjs"
+  },
+  "dependencies": {
+    "tdesign-miniprogram": "1.18.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "esbuild": "0.28.2",
+    "jsdom": "26.1.0",
+    "miniprogram-api-typings": "5.3.1",
+    "miniprogram-simulate": "1.7.0",
+    "typescript": "5.9.3"
+  }
+}

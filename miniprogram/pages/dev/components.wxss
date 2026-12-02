@@ -1,0 +1,22 @@
+.gallery { padding: 48rpx 32rpx; }
+.gallery__title { display: block; font-size: 46rpx; font-weight: 680; margin-bottom: 16rpx; }
+.gallery__section { display: block; font-size: 30rpx; font-weight: 620; margin: 30rpx 0 16rpx; }
+.gallery__message { display: block; color: #176a54; font-size: 27rpx; }
+.specimen {
+  display: block;
+  margin-bottom: 20rpx;
+  overflow: hidden;
+  border: 2rpx solid #dce8e1;
+  border-radius: 20rpx;
+  background: #fff;
+}
+.specimen__label {
+  display: block;
+  font-size: 24rpx;
+  line-height: 34rpx;
+  font-weight: 620;
+  color: #326655;
+  margin: 0 26rpx;
+  padding: 22rpx 0 16rpx;
+  border-bottom: 2rpx solid #ecf0ee;
+}

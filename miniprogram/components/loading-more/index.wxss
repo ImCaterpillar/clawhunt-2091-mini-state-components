@@ -1,0 +1,17 @@
+.loading-more {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 116rpx;
+  padding: 16rpx 24rpx;
+  font-size: 27rpx;
+  color: #52695f;
+  --td-brand-color: #176a54;
+  --td-brand-color-light: #e1efe7;
+  --td-brand-color-light-active: #d4e8dd;
+  --td-loading-color: #176a54;
+  --td-loading-text-color: #52695f;
+}
+.loading-more__action { display: flex; align-items: center; gap: 20rpx; }
+.loading-more__end { color: #52695f; }

@@ -1,0 +1,22 @@
+$ pnpm run build && node --test tests/states.test.cjs
+$ tsc -p tsconfig.json && node scripts/copy-native.cjs
+trial -> wx.reLaunch /pages/home/index; mounted specimens=0
+✔ trial 直连开发页执行 reLaunch 回首页，未挂载组件 (36.999166ms)
+release -> wx.reLaunch /pages/home/index; mounted specimens=0
+✔ release 直连开发页执行 reLaunch 回首页，未挂载组件 (28.572125ms)
+✔ develop 比照 app 路由直连后挂载 11 个实际组件状态 (56.540792ms)
+✔ 环境未知时只执行首页跳转 (14.731208ms)
+✔ 5 个空态完整绑定不同插画、标题、说明及可选按钮 (41.478083ms)
+✔ 空态按钮根据当前场景发出 action，调用方可关闭操作 (23.222625ms)
+✔ 列表进入加载、失败重试、结束时反馈与事件跟随状态 (16.882833ms)
+✔ 骨架预设默认四行，支持行数变化，详情和首页结构正确 (9.9655ms)
+✔ 骨架行数接受 0 到 100 的整数，异常值回落默认四行且可继续更新 (61.765125ms)
+✔ 五个原始 SVG 都在 8KB 以内 (1.033875ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1318.707625

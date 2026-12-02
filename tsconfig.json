@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2019"],
+    "strict": true,
+    "rootDir": "miniprogram",
+    "outDir": "build",
+    "types": ["miniprogram-api-typings"],
+    "skipLibCheck": true
+  },
+  "include": ["miniprogram/**/*.ts"]
+}

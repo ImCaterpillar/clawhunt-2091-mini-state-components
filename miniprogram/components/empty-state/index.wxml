@@ -1,0 +1,8 @@
+<view class="empty" aria-role="status">
+  <image class="empty__image" src="{{asset}}" mode="aspectFit" aria-hidden="true" />
+  <text class="empty__title">{{title}}</text>
+  <text class="empty__description">{{description}}</text>
+  <view wx:if="{{showAction && label}}" class="empty__action">
+    <t-button id="action-button" theme="light" size="medium" content="{{label}}" bind:tap="act" />
+  </view>
+</view>

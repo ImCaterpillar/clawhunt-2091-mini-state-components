@@ -1,0 +1,13 @@
+{
+  "description": "Native mini program states demo",
+  "appid": "touristappid",
+  "projectname": "mini-state-components",
+  "miniprogramRoot": "build/",
+  "compileType": "miniprogram",
+  "libVersion": "3.10.0",
+  "setting": {
+    "es6": true,
+    "minified": false,
+    "urlCheck": true
+  }
+}

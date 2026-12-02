@@ -1,0 +1,22 @@
+<view wx:if="{{permitted}}" class="gallery">
+  <text class="gallery__title">通用组件</text>
+  <text wx:if="{{lastAction}}" class="gallery__message">{{lastAction}}</text>
+
+  <text class="gallery__section">空态</text>
+  <view wx:for="{{emptyScenes}}" wx:key="*this" class="specimen" data-state="empty-{{item}}">
+    <text class="specimen__label">{{item}}</text>
+    <empty-state scene="{{item}}" bind:action="reportAction" />
+  </view>
+
+  <text class="gallery__section">列表加载</text>
+  <view wx:for="{{loadStates}}" wx:key="*this" class="specimen" data-state="loading-{{item}}">
+    <text class="specimen__label">{{item}}</text>
+    <loading-more status="{{item}}" bind:retry="reportRetry" />
+  </view>
+
+  <text class="gallery__section">骨架屏</text>
+  <view wx:for="{{skeletonPresets}}" wx:key="*this" class="specimen" data-state="skeleton-{{item}}">
+    <text class="specimen__label">{{item}}</text>
+    <skeleton preset="{{item}}" />
+  </view>
+</view>

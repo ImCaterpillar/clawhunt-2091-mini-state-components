@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "通用组件",
+  "usingComponents": {
+    "empty-state": "../../components/empty-state/index",
+    "loading-more": "../../components/loading-more/index",
+    "skeleton": "../../components/skeleton/index"
+  }
+}

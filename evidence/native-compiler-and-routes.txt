@@ -1,0 +1,6 @@
+Official wcc and wcsc compile the complete built directory, including the home page and TDesign.
+All 8 registered pages and components have their compiled JS, JSON, WXML and WXSS.
+develop home link: true gallery instances: 11 relaunch: none
+trial home link: false gallery instances: 0 relaunch: /pages/home/index
+release home link: false gallery instances: 0 relaunch: /pages/home/index
+If account info is unavailable, direct access falls back to the home page.

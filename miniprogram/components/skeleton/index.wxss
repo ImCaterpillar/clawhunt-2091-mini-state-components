@@ -1,0 +1,28 @@
+.skeleton { display: flex; flex-direction: column; gap: 22rpx; padding: 28rpx; }
+.skeleton__card { display: flex; align-items: center; gap: 20rpx; }
+.skeleton__card-body { display: flex; flex: 1; flex-direction: column; gap: 16rpx; }
+.bar {
+  border-radius: 10rpx;
+  background-color: #e3ebe6;
+  background-image: linear-gradient(105deg, #e3ebe6 24%, #f2f7f4 46%, #e3ebe6 68%);
+  background-size: 280% 100%;
+  animation: state-skeleton-sweep 1.4s linear infinite;
+}
+.skeleton__thumb { width: 94rpx; height: 72rpx; }
+.skeleton__line { height: 16rpx; }
+.skeleton__line--primary { width: 72%; }
+.skeleton__line--short { width: 52%; }
+.skeleton__cover { height: 190rpx; }
+.skeleton__paragraph { height: 24rpx; }
+.skeleton__paragraph--wide { width: 100%; }
+.skeleton__paragraph--medium { width: 83%; }
+.skeleton__paragraph--short { width: 62%; }
+.skeleton__entries, .skeleton__recommendations { display: flex; gap: 18rpx; }
+.skeleton__entry { flex: 1; height: 88rpx; }
+.skeleton__recommendation { flex: 1; display: flex; flex-direction: column; gap: 14rpx; }
+.skeleton__recommendation-image { height: 120rpx; }
+@keyframes state-skeleton-sweep {
+  from { background-position: 120% 0; }
+  to { background-position: -20% 0; }
+}
+@media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
